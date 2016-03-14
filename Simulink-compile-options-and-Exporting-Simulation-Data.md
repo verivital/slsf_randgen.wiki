@@ -1,3 +1,8 @@
+## Compiling Models
+
+* There are three modes in Simulink for running a simulation. Two of these offers code generation and compiling: [link](http://www.mathworks.com/help/simulink/ug/how-the-acceleration-modes-work.html)
+* For these two modes, we can set compiler optimization off and on: [link](http://www.mathworks.com/help/simulink/gui/configuration-parameters-on-all-parameters-tab.html#brjh297-1)
+
 ## Exporting Simulation Data
 
 * Overview and ways to export simulation data: [link](http://www.mathworks.com/help/simulink/ug/exporting-simulation-data.html)
