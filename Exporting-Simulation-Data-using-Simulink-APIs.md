@@ -1,4 +1,4 @@
-Exporting Simulation Data
+## Exporting Simulation Data
 
 * Overview and ways to export simulation data: [link](http://www.mathworks.com/help/simulink/ug/exporting-simulation-data.html)
 
