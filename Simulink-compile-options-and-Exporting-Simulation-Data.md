@@ -11,7 +11,7 @@
 
 * Overview of Signal Logging, How to set up and limitations: [link](http://www.mathworks.com/help/simulink/ug/exporting-signal-data-using-signal-logging.html#bt0cprf)
 
-## Simulink Data Inspector 
+### Simulink Data Inspector 
 
 This is a GUI tool (also has a programmatic interface) to compare signals and simulations.
 
