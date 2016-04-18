@@ -6,7 +6,7 @@ CC says: Shafiul, please rewrite this page in a more formal style, to avoid conf
 
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
-Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). Code are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any _expression_ in an variable named `ans`) are in Matlab language. Any code run in the interpreter is in bold font, and result from the interpreter is followed.
+Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). Code that are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any _expression_ in an variable named `ans`) are in Matlab language. Any code run in the interpreter is in bold font, and result from the interpreter is followed.
 
 The code `C = 0.5-0.4-0.1` performs the arithmetic operation and stores the result in a variable named `C` (here `=` is assignment operator).
 
@@ -61,10 +61,10 @@ Quote begins:
 
 ## Discussion
 
-We will need to compare floats with tolerance limit as demonstrated in the code above, once we start to get inequality in values (for running simulations with different configurations). For example, let `x = 13 + eps(13.0)`, here `x` is the next floating point number after 13 - greater than 13 in terms of magnitude. When checking equality between 13 and `x`, Matlab is able to report that these two are not equal. Value of `x` is `13.00000000000000177636`.
+We will need to compare floats with tolerance limit as demonstrated in the code above, once we start to get inequality in values (for running simulations with different configurations). For example, let `x = 13 + eps(13.0)`, here `x` is the next floating point number after 13, greater than 13 in terms of magnitude. When checking equality between 13 and `x`, Matlab is able to report that these two values are not equal. Value of `x` is `13.00000000000000177636`.
 
-Now if we want to consider both 13 and `x` to be equal (since difference between them is too small), then we may start using a tolerance.
+Now if we want to consider both 13 and `x` to be equal (since difference between them is too small), then we may start using a tolerance method.
 
-However, for the time being I think we do not need that. Because for the models I am generating now, I am checking equality using _normally_, and did not find any inequality so far. As I understand, we only need to use tolerance when we get an inequality.
+However, for the time being I think we do not need that. Because for the models I am generating now, I am checking equality using built-in `==` operator, and did not find any inequality so far. As I understand, we only need to use tolerance when we get an inequality.
 
-In other words, Matlab is more stringent than us in terms of determining if two floats are unequal. This works in our favour as we try to find inequality in values.
+In other words, Matlab is more stringent than us in terms of determining if two floats are unequal. This works in our favour as we try to find inequality in values (for now), no matter how minuscule the difference is.
