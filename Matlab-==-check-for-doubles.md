@@ -6,9 +6,9 @@ Perform a few subtraction operations on a floating-point number and store the re
 
 `C = 0.5-0.4-0.1`
 
-`C =`
+C =
 
-  `-2.7756e-17`
+  -2.7756e-17
 
 Intuitively, C should be equal to exactly 0. Its small value is due to the nature of floating-point arithmetic.
 
@@ -16,17 +16,27 @@ Compare C to 0 for equality.
 
 `C == 0`
 
-`ans =`
+ans =
 
-     `0`
+     0
 
 Compare floating-point numbers using a tolerance, tol, instead of using ==.
 
 `tol = eps(0.5);`
 `abs(C-0) < tol`
 
-`ans =`
+ans =
 
-     `1`
+     1
 
 The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
+
+## Discussion
+
+We will need to compare floats with tolerance limit as demonstrated in the code above, once we start to get inequality in values (for running simulations with different configurations). For example, let `x = 13 + eps(13.0)`, here `x` is the next floating point number after 13 - greater than 13 in terms of magnitude. When checking equality between 13 and `x`, Matlab is able to report that these two are not equal. Value of `x` is `13.00000000000000177636`.
+
+Now if we want to consider both 13 and `x` to be equal (since difference between them is too small), then we may start using a tolerance.
+
+However, for the time being I think we do not need that. Because for the models I am generating now, I am checking equality using _normally_, and did not find any inequality so far. As I understand, we only need to use tolerance when we get an inequality.
+
+In other words, Matlab is more stringent than us in terms of determining if two floats are unequal. This works in our favour as we try to find inequality in values.
