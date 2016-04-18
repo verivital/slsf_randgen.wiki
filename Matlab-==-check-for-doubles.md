@@ -7,9 +7,19 @@ Shafiul says: I am sorry for creating confusion. I actually copy-pasted the begi
 
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
-Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). The code that are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any expression in an variable named `ans`. Any code run in the interpreter is in bold font, and result from the interpreter is in italic font. Code is in Matlab language.
+Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). Code are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any _expression_ in an variable named `ans`) are in Matlab language. Any code run in the interpreter is in bold font, and result from the interpreter is followed.
 
-The code `C = 0.5-0.4-0.1` performs the arithmetic operation and stores the result in a variable named `C`. Arithmetic equality check between two expressions (in our case, checking whether resulting floats from two expressions are equal) are done using the `==` operator, which returns boolean result (0 or 1).
+The code `C = 0.5-0.4-0.1` performs the arithmetic operation and stores the result in a variable named `C` (here `=` is assignment operator).
+
+After executing the code `C = 0.5-0.4-0.1` in the interpreter, Matlab immediately shows following text:
+
+` C =`
+
+   `-2.7756e-17`
+
+Showing the result of the code.
+
+Arithmetic equality check between two expressions (the expressions have numeric type) are done using the `==` operator, which returns boolean result (0 or 1).
 
 Quote begins:
 
@@ -19,9 +29,9 @@ Quote begins:
 
 > **`C = 0.5-0.4-0.1`**
 
-> _C =_
+> `C =`
 
->   _-2.7756e-17_
+>  ` -2.7756e-17`
 
 > Intuitively, C should be equal to exactly 0. Its small value is due to the nature of floating-point arithmetic.
 
@@ -29,20 +39,20 @@ Quote begins:
 
 > **`C == 0`**
 
-> _ans =_
+> `ans =`
 
->     _ 0_
+>`     0`
 
 > Compare floating-point numbers using a tolerance, tol, instead of using ==.
 
 > **`tol = eps(0.5);`**
 > **`abs(C-0) < tol`**
 
-> _ans =_
+> `ans =`
 
->      _1_
+> `     1`
 
-> The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
+> The two numbers, `C` and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
 
 ## Related Materials
 
