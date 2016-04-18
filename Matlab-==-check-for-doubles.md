@@ -31,6 +31,12 @@ ans =
 
 The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
 
+## Other Materials
+
+* [eps](http://www.mathworks.com/help/matlab/ref/eps.html)
+* [One discussion](https://www.mathworks.com/matlabcentral/newsreader/view_thread/66553)
+* [One implementation](http://www.mathworks.com/matlabcentral/fileexchange/11305-springlab/content/IsNear.m)
+
 ## Discussion
 
 We will need to compare floats with tolerance limit as demonstrated in the code above, once we start to get inequality in values (for running simulations with different configurations). For example, let `x = 13 + eps(13.0)`, here `x` is the next floating point number after 13 - greater than 13 in terms of magnitude. When checking equality between 13 and `x`, Matlab is able to report that these two are not equal. Value of `x` is `13.00000000000000177636`.
