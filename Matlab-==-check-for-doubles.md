@@ -7,7 +7,7 @@ Shafiul says: I am sorry for creating confusion. I actually copy-pasted the begi
 
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
-Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). The code that are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any expression in an variable named `ans`. Code run in the interpreter is in Bold font, and result from the interpreter is in italic font.
+Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). The code that are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any expression in an variable named `ans`. Any code run in the interpreter is in bold font, and result from the interpreter is in italic font. Code is in Matlab language.
 
 The code `C = 0.5-0.4-0.1` performs the arithmetic operation and stores the result in a variable named `C`. Arithmetic equality check between two expressions (in our case, checking whether resulting floats from two expressions are equal) are done using the `==` operator, which returns boolean result (0 or 1).
 
@@ -31,7 +31,7 @@ Quote begins:
 
 > _ans =_
 
->      _0_
+>     _ 0_
 
 > Compare floating-point numbers using a tolerance, tol, instead of using ==.
 
