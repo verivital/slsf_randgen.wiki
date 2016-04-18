@@ -1,0 +1,32 @@
+## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
+
+Some floating-point numbers cannot be represented exactly in binary form. This leads to small differences in results that the == operator reflects.
+
+Perform a few subtraction operations on a floating-point number and store the result in C.
+
+`C = 0.5-0.4-0.1`
+
+`C =`
+
+  `-2.7756e-17`
+
+Intuitively, C should be equal to exactly 0. Its small value is due to the nature of floating-point arithmetic.
+
+Compare C to 0 for equality.
+
+`C == 0`
+
+`ans =`
+
+     `0`
+
+Compare floating-point numbers using a tolerance, tol, instead of using ==.
+
+`tol = eps(0.5);`
+`abs(C-0) < tol`
+
+`ans =`
+
+     `1`
+
+The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
