@@ -3,38 +3,40 @@ CC says: Shafiul, please rewrite this page in a more formal style, to avoid conf
 * An operator can mean different things in different programming languages and yet something else in logic. So please be specific about the language you are referring to when using an operator.
 * Also do not use unnecessary abbreviations. I guess `ans` stands for answer, but such guess work is just confusing.
 
+Shafiul says: I am sorry for creating confusion. I actually copy-pasted the beginning part (the text under heading "From Matlab Documentation") from their site, that's why I did not change any text. Now I am adding more details to avoid any ambiguity.
+
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
-Some floating-point numbers cannot be represented exactly in binary form. This leads to small differences in results that the == operator reflects.
+> Some floating-point numbers cannot be represented exactly in binary form. This leads to small differences in results that the == operator reflects.
 
-Perform a few subtraction operations on a floating-point number and store the result in C.
+> Perform a few subtraction operations on a floating-point number and store the result in C.
 
-`C = 0.5-0.4-0.1`
+> `C = 0.5-0.4-0.1`
 
-C =
+> C =
 
-  -2.7756e-17
+>   -2.7756e-17
 
-Intuitively, C should be equal to exactly 0. Its small value is due to the nature of floating-point arithmetic.
+> Intuitively, C should be equal to exactly 0. Its small value is due to the nature of floating-point arithmetic.
 
-Compare C to 0 for equality.
+> Compare C to 0 for equality.
 
-`C == 0`
+> `C == 0`
 
-ans =
+> ans =
 
-     0
+>      0
 
-Compare floating-point numbers using a tolerance, tol, instead of using ==.
+> Compare floating-point numbers using a tolerance, tol, instead of using ==.
 
-`tol = eps(0.5);`
-`abs(C-0) < tol`
+> `tol = eps(0.5);`
+> `abs(C-0) < tol`
 
-ans =
+> ans =
 
-     1
+>      1
 
-The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
+> The two numbers, C and 0, are closer to one another than two consecutive floating-point numbers. They are essentially equal.
 
 ## Other Materials
 
