@@ -1,3 +1,8 @@
+CC says: Shafiul, please rewrite this page in a more formal style, to avoid confusion. For example:
+* C could just be a variable name or indicate code in the C language.
+* An operator can mean different things in different programming languages and yet something else in logic. So please be specific about the language you are referring to when using an operator.
+* Also do not use unnecessary abbreviations. I guess `ans` stands for answer, but such guess work is just confusing.
+
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
 Some floating-point numbers cannot be represented exactly in binary form. This leads to small differences in results that the == operator reflects.
