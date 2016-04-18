@@ -3,7 +3,6 @@ CC says: Shafiul, please rewrite this page in a more formal style, to avoid conf
 * An operator can mean different things in different programming languages and yet something else in logic. So please be specific about the language you are referring to when using an operator.
 * Also do not use unnecessary abbreviations. I guess `ans` stands for answer, but such guess work is just confusing.
 
-Shafiul says: I am sorry for creating confusion. I actually copy-pasted the beginning part (the text under heading "From Matlab Documentation") from their site, that's why I did not change any text. Now I am adding more details to avoid any ambiguity.
 
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
