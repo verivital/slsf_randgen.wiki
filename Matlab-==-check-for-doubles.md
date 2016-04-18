@@ -1,3 +1,5 @@
+_A better title: Equality checking of floats in Matlab (did not edit the title as this will change link of the page)._
+
 CC says: Shafiul, please rewrite this page in a more formal style, to avoid confusion. For example:
 * C could just be a variable name or indicate code in the C language.
 * An operator can mean different things in different programming languages and yet something else in logic. So please be specific about the language you are referring to when using an operator.
