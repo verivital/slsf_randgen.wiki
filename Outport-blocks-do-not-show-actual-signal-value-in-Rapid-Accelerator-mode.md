@@ -1,6 +1,6 @@
-When simulating [this model](https://www.dropbox.com/s/1xg6ku6iwfe8x16/Example.zip?dl=0) in Rapid Accelerator mode, _Outport_ blocks connected to the _For Each_ block does not reflect actual simulation values (always contain 0). Interestingly, if an [Outport](http://www.mathworks.com/help/simulink/slref/outport.html) block is connected to any other block (say the _Constant _block) it (the Outport block) shows actual simulation value.
+When simulating [this model](https://www.dropbox.com/s/1xg6ku6iwfe8x16/Example.zip?dl=0) in Rapid Accelerator mode, _Outport_ blocks connected to the _For Each_ block does not reflect actual simulation values (always contain 0). Interestingly, if an [Outport](http://www.mathworks.com/help/simulink/slref/outport.html) block is connected to any other block (say the _Constant _ block) it (the Outport block) shows actual simulation value.
 
-The model originally appears in a [bug report](http://www.mathworks.com/support/bugreports/1216088). The model has a For Each block inside which another subsystem block with a _Trigger _block appears. 
+The model originally appears in a [bug report](http://www.mathworks.com/support/bugreports/1216088). The model has a For Each block inside which another subsystem block with a _Trigger _ block appears. 
 
 I've used the `sim ` command to capture values of the Output port.
 
@@ -20,7 +20,7 @@ I've used the `sim ` command to capture values of the Output port.
 
  - Another thing noticed is when we enable [Signal Logging](http://www.mathworks.com/help/simulink/ug/configuring-a-signal-for-signal-logging.html) for the model and log signals, then the Outport blocks also give correct values (both in signal logging variable `logsout` and output variable `yout` of the model)
 
- - If we remove _the _Trigger blocks from both of the _Subsystem _and _Model Reference_ blocks, then we start getting values for the Outport block.
+ - If we remove the _Trigger_ blocks from both of the _Subsystem _ and _Model Reference_ blocks, then we start getting values for the Outport block.
 
 ## Conclusion
 
