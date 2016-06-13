@@ -15,3 +15,9 @@ Simulink has a guideline on "How to Handle Algebraic Loops in a Model" [1] from 
 
 ## References
 [1](http://www.mathworks.com/help/simulink/ug/algebraic-loops.html)
+
+## Setup
+
+ - Matlab 2015a
+ - Linux
+ - Normal and Accelerator mode
