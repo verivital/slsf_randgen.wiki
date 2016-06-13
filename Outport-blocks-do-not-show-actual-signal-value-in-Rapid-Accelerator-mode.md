@@ -1,6 +1,6 @@
 When simulating [this model](https://www.dropbox.com/s/1xg6ku6iwfe8x16/Example.zip?dl=0) in Rapid Accelerator mode, _Outport_ blocks connected to the _For Each_ block does not reflect actual simulation values (always contain 0). Interestingly, if an [Outport](http://www.mathworks.com/help/simulink/slref/outport.html) block is connected to any other block (say the _Constant_ block) it (the Outport block) shows actual simulation value.
 
-The model originally appears in a [bug report](http://www.mathworks.com/support/bugreports/1216088). The model has a For Each block inside which another subsystem block with a _Trigger _ block appears. 
+The model originally appears in a [bug report](http://www.mathworks.com/support/bugreports/1216088). The model has a For Each block inside which another subsystem block with a _Trigger_ block appears. 
 
 I've used the `sim ` command to capture values of the Output port.
 
