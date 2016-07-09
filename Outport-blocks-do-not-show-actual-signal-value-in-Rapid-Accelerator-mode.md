@@ -27,6 +27,7 @@ I've used the `sim ` command to capture values of the Output port.
 I'm not sure whether this is a problem related to the specific model (For Each block and Trigger block) or a problem related to the Outport block. This only happens when simulating in the Rapid Accelerator mode. To clarify, I've asked question on Matlab Answers forum on June 9, but no one has answered it yet.
 
 CC says: Can you add a link to the forum question you asked?
+[Here is the link](http://www.mathworks.com/matlabcentral/answers/288954-outport-blocks-do-not-show-actual-signal-value-in-rapid-accelerator-mode)
 
 ## Resources
  - [Various Limitations and facts of Rapid Accelerator mode](http://www.mathworks.com/help/simulink/ug/designing-your-model-for-effective-acceleration.html)
