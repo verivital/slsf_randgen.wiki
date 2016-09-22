@@ -1,1 +1,0 @@
-* **[CyFuzz Home Page](http://shafiulazam.com/cyfuzz)**
