@@ -35,5 +35,13 @@ Now to make apply the updates to your local copy, run following command. Note th
     git pull
 
 
-    
+# Source code structure: Simulink/Stateflow generator
 
+All files for Simulink/Stateflow (model) generator are located in `slsf` directory.
+
+Run `sgtest.m` (by opening Matlab and typing `sgtest` in Matlab command window) to run the generator which creates models and also compares them. Check-out our [CyPhy paper](http://ranger.uta.edu/~csallner/papers/Chowdhury16CyFuzz-abstract.html) for understanding what this script does. This script runs all five "phases" of the CyFuzz framework.    
+
+Other files in this directory:
+
+* `cfg.m` has all the configuration options for `sgtest.m` script. Experiment with various options and save the file before running `sgtest.m`
+* `simple_generator.m` contains the class `simple_generator`. This class is responsible for generating one single random model using it's various member functions. Once this is done, the class uses `simulator` class to simulate the model and fix many errors in the random-generated model ("Fix Errors" phase).
