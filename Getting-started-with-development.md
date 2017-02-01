@@ -1,10 +1,13 @@
+# Getting help
+If you run into problems please [comment here](https://github.com/verivital/slsf_randgen/issues/8).
+
 # VMware Image
 
 If you have a VMware Image (cf.zip) of this project:
 * Unzip the file
 * Download [VMware Workstation Player](http://www.vmware.com/products/player/playerpro-evaluation.html) (search in Google if the link doesn't work) 
 * Open VMware and click "Open a Virtual Machine". Then browse to the path where you unzipped the project file and select it.
-* You should now be able run the VMware image.
+* You should now be able run the VMware image. Password is `a`
 
 ## Project location
 
@@ -12,7 +15,25 @@ When you run the VMware image, you'll be given a Ubuntu work environment. The pr
 
 ## Running Matlab
 
-Open up a terminal and type `matlab`. This will open up Matlab. You need to be connected to University network otherwise Matlab won't be able to validate license. If you're working from home connect using VPN.
+Open up a terminal (`ctrl + t`) and type `matlab`. This will open up Matlab. You need to be connected to University network otherwise Matlab won't be able to validate license. If you're working from home connect using VPN.
 
 # Updating Source code
+This project is managed using Git. Since we're constantly updating source code, it's expected that you'd also want to update your source code frequently. If you're familiar with Git, you just need to checkout the `random-generation` branch and pull it. If you're not familiar, [here is a quick tutorial by me](http://www.slideshare.net/banglacity3/hello-git)
+
+## Users of VMware image
+
+You already have Git installed. Open up a terminal and type following command to go to the project directory:
+
+    cd ~/workspace/slsf_randgen
+
+Running following command will download the latest source code, but will not change your local copy. This way you know which files got updated since you last issued this command:
+
+    git fetch origin
+
+Now to make apply the updates to your local copy, run following command. Note that this will fail if you've made changes that conflict with the repository _(as expected from Git)_
+
+    git pull
+
+
+    
 
