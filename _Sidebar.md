@@ -1,1 +1,2 @@
-* **[CyFuzz Home Page](http://shafiulazam.com/cyfuzz)**
+_Navigation Links_
+* **[CyFuzz Home Page](https://github.com/verivital/slsf_randgen/wiki)**
