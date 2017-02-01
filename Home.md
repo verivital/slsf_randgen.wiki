@@ -1,7 +1,7 @@
 # CyFuzz: A Differential Testing Framework for Cyber-Physical Systems Development Environments
 
 Welcome to the CyFuzz project! Prototype implementation for *Simulink* is located under `slsf` 
-directory. Check out [how to run the tool](How_to_run).
+directory. Check out [how to run the tool](How-to-run).
 
 # Recent News
 
