@@ -12,4 +12,4 @@ Embedded Coder
 
 Rapid Simulation
 
-> 
+* [Example with code](https://www.mathworks.com/help/rtw/examples/using-rsim-target-for-batch-simulations.html)
