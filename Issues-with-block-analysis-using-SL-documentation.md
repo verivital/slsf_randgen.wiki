@@ -1,1 +1,1 @@
-1. Documentation for blocks are scattered throughout different sources. For example, output data-type for block `Discrete/Counter Free-Running` is not listed in the block-specific parameter page, but can be found in it's own help page.
+1. (Very minor) Documentation for blocks are scattered throughout different sources. For example, output data-type for block `Discrete/Counter Free-Running` is not listed in the block-specific parameter page, but can be found in it's own help page. Argument against: output data-type is not supposed to be found in block-specific parameter page.
