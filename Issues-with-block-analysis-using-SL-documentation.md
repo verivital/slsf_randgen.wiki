@@ -1,0 +1,1 @@
+1. Documentation for blocks are scattered throughout different sources. For example, output data-type for block `Discrete/Counter Free-Running` is not listed in the block-specific parameter page, but can be found in it's own help page.
