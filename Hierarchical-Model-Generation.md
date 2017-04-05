@@ -1,0 +1,1 @@
+* [Limitations of Model referencing, difference with subsystems](https://www.mathworks.com/help/simulink/ug/model-architecture-guidelines.html)
