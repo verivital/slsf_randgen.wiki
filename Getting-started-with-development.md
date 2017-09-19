@@ -57,5 +57,6 @@ The comparison framework (signal logging and compare phases) is implemented usin
 
 ## Classes
 
-* `cfg.m` has all the configuration options for `sgtest.m` script. Experiment with various options and save the file before running `sgtest.m`
-* `simple_generator.m` contains the class `simple_generator`. This class is responsible for generating one single random model at a particular hierarchy level. Once this is done, the class uses `simulator` class to simulate the model and fix many errors in the random-generated model ("Fix Errors" phase). If a valid model was generated, next this class calls instance of `comparator` class to pass the model in the comparison framework.
+* `cfg` has all the configuration options for `sgtest.m` script. Experiment with various options and save the file before running `sgtest.m`
+* `simple_generator` contains the class `simple_generator`. This class is responsible for generating one single random model at a particular hierarchy level. Once this is done, the class uses `simulator` class to simulate the model and fix many errors in the random-generated model ("Fix Errors" phase). If a valid model was generated, next this class calls instance of `comparator` class to pass the model in the comparison framework. Subclass `hier_generator` is used to generate any child model whereas `simple_generator` is used to create top-level models.
+* `blockchooser` Determines which blocks to include in a random model. This class is used by the `simple_generator` class to randomly choose blocks for a model, respecting the user configuration (`cfg.m` file). Sub-classes are `subsystem_block_chooser` (among many others) which selects blocks for a subsystem (child model).
