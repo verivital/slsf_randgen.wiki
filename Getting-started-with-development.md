@@ -35,13 +35,27 @@ Now to make apply the updates to your local copy, run following command. Note th
     git pull
 
 
-# Source code structure: Simulink/Stateflow generator
+# Simulink/Stateflow Generator
 
 All files for Simulink/Stateflow (model) generator are located in `slsf` directory.
 
+## CyFuzz phase implementations
+
 Run `sgtest.m` (by opening Matlab and typing `sgtest` in Matlab command window) to run the generator which creates models and also compares them. Check-out our [CyPhy paper](http://ranger.uta.edu/~csallner/papers/Chowdhury16CyFuzz-abstract.html) for understanding what this script does. This script runs all five "phases" of the CyFuzz framework.    
 
-Other files in this directory:
+### Select Blocks and Connect Ports
+
+These phases are implemented in the `simple_generator` class. An *instance* of this class is created for every random model you ask to create in the `sgtest` script. Then again, any instance of this class represents (contains all data structures necessary) a Simulink model in a particular hierarchy level only. This means, if a top-level model has 2 child-models in total, three instances of this class will be created.
+
+### Fix Error
+
+This phase is implemented in the `simulator` class.
+
+### Comparison
+
+The comparison framework (signal logging and compare phases) is implemented using the `comparator` class.
+
+## Classes
 
 * `cfg.m` has all the configuration options for `sgtest.m` script. Experiment with various options and save the file before running `sgtest.m`
-* `simple_generator.m` contains the class `simple_generator`. This class is responsible for generating one single random model using it's various member functions. Once this is done, the class uses `simulator` class to simulate the model and fix many errors in the random-generated model ("Fix Errors" phase).
+* `simple_generator.m` contains the class `simple_generator`. This class is responsible for generating one single random model at a particular hierarchy level. Once this is done, the class uses `simulator` class to simulate the model and fix many errors in the random-generated model ("Fix Errors" phase). If a valid model was generated, next this class calls instance of `comparator` class to pass the model in the comparison framework.
