@@ -15,7 +15,7 @@ When you run the VMware image, you'll be given a Ubuntu work environment. The pr
 
 ## Running Matlab
 
-Open up a terminal (`ctrl + t`) and type `matlab`. This will open up Matlab. You need to be connected to University network otherwise Matlab won't be able to validate license. If you're working from home connect using VPN.
+Open up a terminal (`ctrl + t`) and type `matlab`. This will open up Matlab, given it has been installed correctly in the VM. UTA students: you need to be connected to university network otherwise Matlab (version 2015a) won't be able to validate license. If you're working from home connect using VPN. Newer Matlab versions wont require using VPN, you can sign in using your MathWorks account.
 
 # Updating Source code
 This project is managed using Git. Since we're constantly updating source code, it's expected that you'd also want to update your source code frequently. If you're familiar with Git, you just need to checkout the `random-generation` branch and pull it. If you're not familiar, [here is a quick tutorial by me](http://www.slideshare.net/banglacity3/hello-git)
