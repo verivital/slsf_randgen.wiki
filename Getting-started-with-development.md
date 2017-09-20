@@ -51,9 +51,15 @@ These phases are implemented in the `simple_generator` class. An *instance* of t
 
 This phase is implemented in the `simulator` class.
 
+### Signal Logging
+
+Once a random model has been generated successfully (i.e. a valid model could be generated), the `simple_generator` class calls the `difftester` class.
+
+This class simulates/executes the random model varying simulation modes, optimization flags etc. It also records all simulation results (aka *logged signals*) for each of the different simulation mode/optimization combination.
+
 ### Comparison
 
-The comparison framework (signal logging and compare phases) is implemented using the `comparator` class.
+Once simulation results are available, the `difftester` class uses the `comparator` class to actually compare all the simulation results, thus looking for dissimilarities.
 
 ## Classes
 
