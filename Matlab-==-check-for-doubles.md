@@ -1,11 +1,5 @@
 _A better title: Equality checking of floats in Matlab (did not edit the title as this will change link of the page)._
 
-CC says: Shafiul, please rewrite this page in a more formal style, to avoid confusion. For example:
-* C could just be a variable name or indicate code in the C language.
-* An operator can mean different things in different programming languages and yet something else in logic. So please be specific about the language you are referring to when using an operator.
-* Also do not use unnecessary abbreviations. I guess `ans` stands for answer, but such guess work is just confusing.
-
-
 ## From Matlab [documentation](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3):
 
 Following text is taken from Matlab web [site](http://www.mathworks.com/help/matlab/ref/eq.html#bt2klek-3). Code that are executed in Matlab command line (an interpreter which evaluates the code instantly and saves answer of any _expression_ in an variable named `ans`) are in Matlab language. Any code run in the interpreter is in bold font, and result from the interpreter is followed.
