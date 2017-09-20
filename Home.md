@@ -1,5 +1,8 @@
 # Finding bugs in Matlab/Simulink compiler tool chain using randomized differential testing
-Welcome to the CyFuzz project! Prototype implementation for *Simulink* is located under `slsf` 
+
+In this project, we are developing automated tool to generate random, valid Simulink models which are inputs to the Matlab/Simulink tool chain. Using these inputs in a differential testing framework, our tool automatically finds Simulink tool chain bugs.   
+
+Prototype implementation for Simulink is located under `slsf` 
 directory. Check out [how to run the tool](How-to-run).
 
 # Recent News
@@ -11,23 +14,21 @@ directory. Check out [how to run the tool](How-to-run).
 
 ## Contribute
 
-We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub; please be familiar with different git branches. Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
+We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub; please be familiar with different git branches. 
 
-Other temporary branches:
-
- - n/a
+Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
 
 ### Requirements
 
-- Matlab with Simulink. Matlab scripts can be run from either Windows or Linux (as tested so far).
+- Matlab with Simulink (r2015a). Matlab scripts can be run from either Windows or Linux (as tested so far).
 
 Optional requirements:
 
- - Python3: if you want to detect crash-bugs. Python2 might not work. Also require Linux (I've tested the scripts in Ubuntu 14.04+) to run the Python scripts, as I've not tested them in other platforms. 
+ - Python3: if you want to detect crash-bugs. Python2 might not work. Also requires Linux (We have tested the scripts in Ubuntu 14.04+) to run the Python scripts, as we have not tested them in other platforms. 
  - [https://embed.cs.utah.edu/csmith/](Csmith): if you want to generate *custom* blocks (see below for instructions)
  
 
-### Building and installing Csmith (required if you want to create custom models)
+### Building and installing Csmith (required if you want to create custom blocks using s-functions)
 
  - Please clone source code from (customized Csmith)[ttps://github.com/shafiul/csmith].
  - To build csmith, follow official doc at https://embed.cs.utah.edu/csmith/
