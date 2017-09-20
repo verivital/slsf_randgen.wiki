@@ -11,7 +11,7 @@ directory. Check out [how to run the tool](How-to-run).
  - Presented demo _Fuzzing Cyber-Physical Systems Development Environments with CyFuzz_ in [HSCC 2017](http://hscc2017.ece.illinois.edu/HSCC2017AcceptedPostersDemos.html)
  - Presented at the 6th Workshop on Design, Modeling, and Evaluation of Cyber Physical Systems (CyPhy'16)
  - [Reproduced bug](https://github.com/verivital/slsf_randgen/wiki/CyFuzz-Reproduced-Bug-in-Simulink)
- - [Sample Models](https://github.com/verivital/slsf_randgen/wiki/Sample-random-models-generated-by-CyFuzz) 
+ - [Tool demo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
 
 ## Contribute
 
