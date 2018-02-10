@@ -6,7 +6,7 @@ Tool implementation for Simulink is located under `slsf`
 directory. Check out [how to run the tool](How-to-run).
 
 # Recent News
- - Our paper ``Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge'' has been accepted in [ICSE 2018](https://www.icse2018.org/)
+ - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted in [ICSE 2018](https://www.icse2018.org/) **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
  - Presented in the students' presentation session and tools demonstration session at [Seventh Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT17/), by Stanford Research Institute (SRI) International, May 2017 
  - Presented demo _Fuzzing Cyber-Physical Systems Development Environments with CyFuzz_ in [HSCC 2017](http://hscc2017.ece.illinois.edu/HSCC2017AcceptedPostersDemos.html)
  - Presented at the 6th Workshop on Design, Modeling, and Evaluation of Cyber Physical Systems (CyPhy'16)
