@@ -1,27 +1,25 @@
-# Finding bugs in Matlab/Simulink compiler tool chain using randomized differential testing
+# Automatically Finding Bugs in Cyber-Physical Systems Development Tools
 
-In this project, we are developing automated tool to generate random, valid Simulink models which are inputs to the Matlab/Simulink tool chain. Using these inputs in a differential testing framework, our tool automatically finds Simulink tool chain bugs.   
+In this project, we are developing automated testing schemes to generate random, valid CPS development tool (currently MathWorks's Simulink) models which are inputs to the tool chain. Using these inputs in a differential testing framework, our tool automatically finds tool chain bugs.   
 
-Prototype implementation for Simulink is located under `slsf` 
+Tool implementation for Simulink is located under `slsf` 
 directory. Check out [how to run the tool](How-to-run).
 
 # Recent News
-
+ - Our paper ``Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge'' has been accepted in [ICSE 2018](https://www.icse2018.org/)
  - Presented in the students' presentation session and tools demonstration session at [Seventh Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT17/), by Stanford Research Institute (SRI) International, May 2017 
  - Presented demo _Fuzzing Cyber-Physical Systems Development Environments with CyFuzz_ in [HSCC 2017](http://hscc2017.ece.illinois.edu/HSCC2017AcceptedPostersDemos.html)
  - Presented at the 6th Workshop on Design, Modeling, and Evaluation of Cyber Physical Systems (CyPhy'16)
  - [Reproduced bug](https://github.com/verivital/slsf_randgen/wiki/CyFuzz-Reproduced-Bug-in-Simulink)
- - [Tool demo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
+ - [CyFuzzdemo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
 
 ## Contribute
 
-We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub; please be familiar with different git branches. 
+We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub. Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
 
-Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
+### Requirements to Run the Tools
 
-### Requirements
-
-- Matlab with Simulink (r2015a). Matlab scripts can be run from either Windows or Linux (as tested so far).
+- Matlab with Simulink version R2017a. Matlab scripts can be run from either Windows or Linux.
 
 Optional requirements:
 
@@ -45,4 +43,3 @@ Adding following in your `bash.rc` will add `Csmith` and `Matlab` executables in
     export PATH=$PATH:/$CSMITH_PATH/src:path/to/matlab/binary
     export C_INCLUDE_PATH=$CSMITH_PATH/runtime
     export CSMITH_HOME=$CSMITH_PATH # Needed for running csmith test driver
-
