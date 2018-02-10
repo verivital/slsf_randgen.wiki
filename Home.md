@@ -10,8 +10,8 @@ directory. Check out [how to run the tool](How-to-run).
  - Presented in the students' presentation session and tools demonstration session at [Seventh Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT17/), by Stanford Research Institute (SRI) International, May 2017 
  - Presented demo _Fuzzing Cyber-Physical Systems Development Environments with CyFuzz_ in [HSCC 2017](http://hscc2017.ece.illinois.edu/HSCC2017AcceptedPostersDemos.html)
  - Presented at the 6th Workshop on Design, Modeling, and Evaluation of Cyber Physical Systems (CyPhy'16)
- - [Reproduced bug](https://github.com/verivital/slsf_randgen/wiki/CyFuzz-Reproduced-Bug-in-Simulink)
- - [CyFuzzdemo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
+ - [ICSE 2018 Artifacts](ICSE-2018-Artifacts)
+ - [Tool demo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
 
 ## Contribute
 
