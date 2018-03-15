@@ -1,3 +1,5 @@
+# Curated Simulink Model Corpus
+[Our coprus of public Simulink models](../Curated-Corpus-of-Publicly-Available-Simulink-Models)
 # Automatically Finding Bugs in Cyber-Physical Systems Development Tools
 
 In this project, we are developing automated testing schemes to generate random, valid CPS development tool (currently MathWorks's Simulink) models which are inputs to the tool chain. Using these inputs in a differential testing framework, our tool automatically finds tool chain bugs.   
