@@ -8,7 +8,8 @@ Most of the Simulink projects allow sharing of their models; for these projects 
 
 For some of the GitHub projects we could not find a license, consequently, we were not able to share these projects. However, we developed a script which can be used to clone the projects with ease. Use the `parse_github_repos` method from the `analyze_complexity_cfg` class for this. The `github_data.mat` file is available in the corpus.
 
-[Download the corpus](https://drive.google.com/drive/folders/0ByjpWd4Nz7vtd0M1THRaRmF4c1k)
+[Download models](https://drive.google.com/drive/folders/0ByjpWd4Nz7vtd0M1THRaRmF4c1k)
+[Download meta information dataset](https://zenodo.org/record/1288778#.WyFbmCAnYuU)
 
 ## Getting the Tool
 
