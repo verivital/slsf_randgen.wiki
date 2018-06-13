@@ -4,13 +4,16 @@
 
 # SLforge: Automatically Finding Bugs in a Commercial Cyber-Physical Systems Development Tool
 
-In this project, we are developing automated testing schemes to generate random, valid CPS development tool (currently MathWorks's Simulink) models which are inputs to the tool chain. Using these inputs in a differential testing framework, our tool automatically finds tool chain bugs.   
-
+We are developing automated testing schemes to generate random, valid Cyber-Physical System (CPS) models to use them in differential testing of commercial CPS development tool chains (e.g. MathWorks' MATLAB/Simulink). Our tool SLforge parses modeling specifications from the vendor-provided documentations, and utilize them to construct valid Simulink models. Our technique has found 10+ confirmed bugs in the Simulink tool chain.
+  
 Tool implementation for Simulink is located under `slsf` 
 directory. Check out [how to run the tool](How-to-run).
 
 # Recent News
- - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted in [ICSE 2018](https://www.icse2018.org/) **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
+ - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted in [40th International Conference on Software Engineering (ICSE) 2018](https://www.icse2018.org/);  **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
+ - Our SLforge poster has received third prize in the ACM Student Research Competition at 40th International Conference on Software Engineering (ICSE) 2018.
+ - Presented poster _Understanding and Improving Cyber-Physical System Models and Development Tools_ at the _Doctoral Symposium_ at 40th International Conference on Software Engineering (ICSE) 2018
+ - Presented our paper _A Curated Corpus or Simulink Models for Model-based Empirical Studies_ at 4th International Workshop on Software Engineering for Smart Cyber-Physical Systems (SEsCPS), co-located at 40th International Conference on Software Engineering (ICSE) 2018
  - Presented in the students' presentation session and tools demonstration session at [Seventh Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT17/), by Stanford Research Institute (SRI) International, May 2017 
  - Presented demo _Fuzzing Cyber-Physical Systems Development Environments with CyFuzz_ in [HSCC 2017](http://hscc2017.ece.illinois.edu/HSCC2017AcceptedPostersDemos.html)
  - Presented at the 6th Workshop on Design, Modeling, and Evaluation of Cyber Physical Systems (CyPhy'16)
