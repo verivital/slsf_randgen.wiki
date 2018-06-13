@@ -4,7 +4,7 @@
 
 Most of the Simulink projects allow sharing of their models; for these projects we have shared them as-is.
 
-For some of the GitHub projects we could not find a license, consequently, we were not able to share these projects. However, we developed a script which can be used to clone the projects with ease.
+For some of the GitHub projects we could not find a license, consequently, we were not able to share these projects. However, we developed a script which can be used to clone the projects with ease. Use the `parse_github_repos` method from the `analyze_complexity_cfg` class for this. The `github_data.mat` file is available in the corpus.
 
 [Please use this link to access the corpus](https://github.com/corpussimulink/corpus/wiki)
 
