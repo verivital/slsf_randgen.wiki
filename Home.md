@@ -22,15 +22,25 @@ directory. Check out [how to run the tool](How-to-run).
  - [ICSE 2018 Artifacts](ICSE-2018-Artifacts)
  - [Tool demo (video)](https://www.youtube.com/watch?v=NQ4HbYNLWf4) 
 
-## Contribute
+# Contribute
 
 We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub. Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
 
-### Requirements to Run the Tools
+# Getting the tool
+
+Use Git to get the latest version and the correct 3rdparty dependencies. 
+Please search and install Git and then invoke the followings in a Git command window: 
+
+    git clone https://github.com/verivital/slsf_randgen.git
+    cd slsf_randgen
+    git submodule init
+    git submodule update
+
+## Requirements
 
 - Matlab with Simulink version R2017a. Matlab scripts can be run from either Windows or Linux.
 
-Optional requirements:
+### Optional requirements:
 
  - Python3: if you want to detect crash-bugs. Python2 might not work. Also requires Linux (We have tested the scripts in Ubuntu 14.04+) to run the Python scripts, as we have not tested them in other platforms. 
  - [https://embed.cs.utah.edu/csmith/](Csmith): if you want to generate *custom* blocks (see below for instructions)
@@ -46,7 +56,7 @@ Optional requirements:
 
 ### Set up environment variables (in Linux) 
 
-Adding following in your `bash.rc` will add `Csmith` and `Matlab` executables in OS path:
+Adding following in your `bash.rc` will add `Csmith` and `MATLAB` executable in OS path:
 
     export CSMITH_PATH=/path/to/csmith
     export PATH=$PATH:/$CSMITH_PATH/src:path/to/matlab/binary
