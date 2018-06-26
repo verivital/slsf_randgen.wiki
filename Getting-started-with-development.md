@@ -5,7 +5,7 @@ If you run into problems please [comment here](https://github.com/verivital/slsf
 
 If you have a VMware Image (cf.zip) of this project:
 * Unzip the file
-* Download [VMware Workstation Player](http://www.vmware.com/products/player/playerpro-evaluation.html) (search in Google if the link doesn't work) 
+* Download [VMware Workstation Player](http://www.vmware.com/products/player/playerpro-evaluation.html) (search if the link doesn't work) 
 * Open VMware and click "Open a Virtual Machine". Then browse to the path where you unzipped the project file and select it.
 * You should now be able run the VMware image. Password is `a`
 
@@ -13,12 +13,12 @@ If you have a VMware Image (cf.zip) of this project:
 
 When you run the VMware image, you'll be given a Ubuntu work environment. The project files are located in "/home/cyfuzz/workspace/slsf_randgen/" directory.
 
-## Running Matlab
+## Running MATLAB
 
-Open up a terminal (`ctrl + t`) and type `matlab`. This will open up Matlab, given it has been installed correctly in the VM. UTA students: you need to be connected to university network otherwise Matlab (version 2015a) won't be able to validate license. If you're working from home connect using VPN. Newer Matlab versions wont require using VPN, you can sign in using your MathWorks account.
+Open up a terminal (`ctrl + t`) and type `matlab`. This will open up MATLAB, given it has been installed correctly in the VM. UTA students: you need to be connected to university network otherwise MATLAB(version 2015a) won't be able to validate license. If you're working from home connect using VPN. Newer Matlab versions wont require using VPN, you can sign in using your MathWorks account.
 
-# Updating Source code
-This project is managed using Git. Since we're constantly updating source code, it's expected that you'd also want to update your source code frequently. If you're familiar with Git, you just need to checkout the `random-generation` branch and pull it. If you're not familiar, [here is a quick tutorial by me](http://www.slideshare.net/banglacity3/hello-git)
+# Updating source code
+This project is managed using Git. Since we're constantly updating source code, it's expected that you'd also want to update your source code frequently. Frequently `pull` from the `master` branch to update the source code. If you're not familiar with Git, [here is a quick tutorial by me](http://www.slideshare.net/banglacity3/hello-git)
 
 ## Users of VMware image
 
@@ -39,7 +39,7 @@ Now to make apply the updates to your local copy, run following command. Note th
 
 All files for Simulink/Stateflow (model) generator are located in `slsf` directory.
 
-## CyFuzz phase implementations
+## CyFuzz (and SLforge) implementation
 
 Run `sgtest.m` (by opening Matlab and typing `sgtest` in Matlab command window) to run the generator which creates models and also compares them. Check-out our [CyPhy paper](http://ranger.uta.edu/~csallner/papers/Chowdhury16CyFuzz-abstract.html) for understanding what this script does. This script runs all five "phases" of the CyFuzz framework.    
 
