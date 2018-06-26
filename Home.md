@@ -24,7 +24,7 @@ directory. Check out [how to run the tool](How-to-run).
 
 # Contribute
 
-We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub. Development branch is `random-generation` where you can find latest code. Stable code can be found in `master`.
+We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub.
 
 # Getting the tool
 
