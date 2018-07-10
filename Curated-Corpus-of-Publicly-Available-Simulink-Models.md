@@ -17,7 +17,20 @@ For some of the GitHub projects we could not find a license, consequently, we we
 Use our tool to reproduce the model-metrics and use other utilities (e.g. cloning all GitHub models).
 The code is available in the `model_metrics` branch (requires MATLAB R2017a).
 
+## Downloading models from the GitHub repositories
+
+As we were not certain of many GitHub model license, we did not include them in the downloadable model archive. However, just executing the following code will download them. 
+
+Get our project's code first, `cd ` to the code directory, and then execute the following in a MATLAB command window:
+
+    CORPUS_HOME = /root/directory/where/you/want/to/save/these/models;
+    copyfile('slsf/+corpus/github_data.mat', './');
+    addpath slsf;
+    target_dir = 'github';
+    mkdir(CORPUS_HOME, target_dir);
+    corpus.checkout_github_repos([CORPUS_HOME filesep target_dir]);
+
 ## Old website
 
-The [old site](https://github.com/corpussimulink/corpus/wiki) contains useful information to reproduce the correlation analysis study from the paper.
+The [old site](https://github.com/corpussimulink/corpus/wiki) contains useful information to reproduce the correlation analysis study from our SEsCPS (at ICSE 2018) [paper](http://conferences.computer.org/icse-w/2018/#!/author-index).
  
