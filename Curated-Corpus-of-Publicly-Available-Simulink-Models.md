@@ -14,8 +14,7 @@ For some of the GitHub projects we could not find a license, consequently, we we
 
 ## Getting the Tool
 
-Use our tool to reproduce the model-metrics and use other utilities (e.g. cloning all GitHub models).
-The code is available in the `model_metrics` branch (requires MATLAB R2017a).
+Use our tool (clone or download from this GitHub repository) to reproduce the model-metrics and use other utilities (e.g. cloning all GitHub models). Requires MATLAB R2017a.
 
 ## Downloading models from the GitHub repositories
 
