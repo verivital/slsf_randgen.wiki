@@ -18,11 +18,11 @@ Use our tool (clone or download from this GitHub repository) to reproduce the mo
 
 ## Downloading models from the GitHub repositories
 
-As we were not certain of many GitHub model license, we did not include them in the downloadable model archive. However, just executing the following code will download them. 
+As we were not certain of some GitHub projects' license, we did not include them in the downloadable model archive. Instead, please execute the following code to automatically download these:
 
-Get our project's code first, `cd ` to the code directory, and then execute the following in a MATLAB command window:
+Download our project's code first, then `cd ` to the code directory and then execute the following in a MATLAB command window:
 
-    CORPUS_HOME = /root/directory/where/you/want/to/save/these/models;
+    CORPUS_HOME = /root/directory/where/you/want/to/download/these/models; % destination
     copyfile('slsf/+corpus/github_data.mat', './');
     addpath slsf;
     target_dir = 'github';
