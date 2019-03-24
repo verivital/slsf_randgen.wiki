@@ -9,7 +9,11 @@ To benefit empirical studies of model-based cyber-physical systems (CPS) and com
 We are developing automated testing schemes to generate random, valid Cyber-Physical System (CPS) models to use them in differential testing of commercial CPS development tool chains (e.g. the popular MATLAB/Simulink tool chain from The  MathWorks). Our tool SLforge parses modeling specifications from the vendor-provided documentations, and utilizes them to construct valid Simulink models, which can be used for randomized differential testing of Simulink. Our technique has already found 10+ confirmed bugs in the Simulink tool chain.
   
 Tool implementation for Simulink is located under `slsf` 
-directory. Check out [how to run the tool](How-to-run).
+directory. 
+
+# Running the tool
+
+- Check out [Simulink model generator and differential testing](How-to-run).
 
 # Recent News
  - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted in [40th International Conference on Software Engineering (ICSE) 2018](https://www.icse2018.org/);  **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
