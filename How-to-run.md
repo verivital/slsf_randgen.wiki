@@ -8,7 +8,7 @@ and uses them in a comparison framework.
 - Edit configurations in `cfg.m`
 - Run `sgtest.m` to generate serially or `sgpar` to generate in parallel (requires Parallel Computing Toolbox)  
 
-Ttested on `R2015a`, `R2017a`, `R2018a`
+Tested on `R2015a`, `R2017a` and `R2018a`
 Tested in Windows (10) and Linux (Ubuntu 14.04, 15.04, 16.04)
 
 Before running the script you may want to change various configuration parameters located in `cfg.m` file.
@@ -17,7 +17,7 @@ Before running the script you may want to change various configuration parameter
 
 You can write a shell script which calls `sgtest` or `sgpar`.
 
-Run the Python3 script `slsf.py` which actually calls the `sgtest.m` file. 
+Additionally, you may run the Python3 script `slsf.py` which actually calls the `sgtest.m` file. 
 Sometimes, Matlab crashes when running the `sgtest.m` directly from Matlab. 
 This crash is not reproducible.  
 If you run `slsf.py` instead, it detects such crashes and re-opens Matlab and 
