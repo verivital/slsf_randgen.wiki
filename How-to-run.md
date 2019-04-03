@@ -6,7 +6,7 @@ and uses them in a comparison framework.
 ## Running from MATLAB
 - `cd slsf`
 - Edit configurations in `cfg.m`
-- Run `sgtest.m` to generate serially or `sgpar` to run parallel (requires Parallel Computing Toolbox)  
+- Run `sgtest.m` to generate serially or `sgpar` to generate in parallel (requires Parallel Computing Toolbox)  
 
 Ttested on `R2015a`, `R2017a`, `R2018a`
 Tested in Windows (10) and Linux (Ubuntu 14.04, 15.04, 16.04)
