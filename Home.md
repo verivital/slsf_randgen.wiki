@@ -6,19 +6,30 @@ To benefit empirical studies of model-based cyber-physical systems (CPS) and com
 
 # SLforge: Automatically Finding Bugs in a Commercial Cyber-Physical Systems Development Tool
 
-We are developing automated testing schemes to generate random, valid Cyber-Physical System (CPS) models to use them in differential testing of commercial CPS development tool chains (e.g. the popular MATLAB/Simulink tool chain from The  MathWorks). Our tool SLforge parses modeling specifications from the vendor-provided documentations, and utilizes them to construct valid Simulink models, which can be used for randomized differential testing of Simulink. Our technique has already found 10+ confirmed bugs in the Simulink tool chain.
+SLforge generates random, valid Simulink models to use them for differential testing of MATLAB/Simulink, the popular commercial CPS development tool chain from MathWorks. The tool parses modeling specifications from the vendor-provided documentations, and utilizes them to construct valid Simulink models which can be used for randomized differential testing of Simulink. Our technique has already found 10+ confirmed bugs in the Simulink tool chain.
   
-Tool implementation for Simulink is located under `slsf` 
-directory. 
+**Tool implementation for Simulink is located in the `slsf` directory.**
 
-# Running the tool
+# Getting SLforge
+
+Clone using git to get the latest version and the correct third-party dependencies. 
+If you have git installed, invoke the followings in a shell: 
+
+    git clone https://github.com/verivital/slsf_randgen.git
+    cd slsf_randgen
+    git submodule init
+    git submodule update
+
+See requirements at the end of this page.
+
+# Running 
 
 - Check out [Simulink model generator and differential testing](How-to-run).
 
 # Recent News
  - SLforge now supports utilizing many-core parallelization out-of-the-shelf (anonymous contribution)! 
- - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted in [40th International Conference on Software Engineering (ICSE) 2018](https://www.icse2018.org/);  **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
- - Our SLforge poster has received third prize in the ACM Student Research Competition at 40th International Conference on Software Engineering (ICSE) 2018.
+ - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted at [40th International Conference on Software Engineering (ICSE) 2018](https://www.icse2018.org/);  **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
+ - SLforge has received third prize in the prestigious ACM/Microsoft Student Research Competition at 40th International Conference on Software Engineering (ICSE) 2018.
  - Presented poster _Understanding and Improving Cyber-Physical System Models and Development Tools_ at the _Doctoral Symposium_ at 40th International Conference on Software Engineering (ICSE) 2018
  - Presented our paper _A Curated Corpus or Simulink Models for Model-based Empirical Studies_ at 4th International Workshop on Software Engineering for Smart Cyber-Physical Systems (SEsCPS), co-located at 40th International Conference on Software Engineering (ICSE) 2018
  - Presented in the students' presentation session and tools demonstration session at [Seventh Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT17/), by Stanford Research Institute (SRI) International, May 2017 
@@ -29,21 +40,13 @@ directory.
 
 # Contribute
 
-We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). We manage the project in GitHub.
-
-# Getting the tool
-
-Use Git to get the latest version and the correct 3rdparty dependencies. 
-Please search and install Git and then invoke the followings in a Git command window: 
-
-    git clone https://github.com/verivital/slsf_randgen.git
-    cd slsf_randgen
-    git submodule init
-    git submodule update
+We welcome new contributors! Please check out [getting started guide](Getting-started-with-development). 
 
 ## Requirements
 
-- Matlab with Simulink version R2017a. Matlab scripts can be run from either Windows or Linux.
+- Windows/Linux (tested on Ubuntu and CentOS)
+- MATLAB with Simulink version R2017a/R2018a
+- Parallel Computing Toolbox for parallel generation of models using multiple CPUs.
 
 ### Optional requirements:
 
