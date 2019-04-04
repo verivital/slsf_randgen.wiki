@@ -1,5 +1,5 @@
 # Getting help
-If you run into problems please [comment here](https://github.com/verivital/slsf_randgen/issues/8).
+If you run into problems please open a new issue or contact us.
 
 # VMware Image
 
