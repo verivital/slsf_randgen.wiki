@@ -1,3 +1,8 @@
+# SLEMI: Finding Compiler bugs in Simulink via Equivalence Modulo Input (EMI)
+
+Our paper on EMI-based mutation of Simulink models to find compiler bugs has been accepted for ICSE 2020! 
+Checkout the resultant [SLEMI](https://github.com/shafiul/slemi) tool which is both efficient than SLforge in finding bugs and also found more bugs than SLforge, using similar compute.
+
 # Curated Collection of Simulink Models for Model-based Empirical Studies
 
 [Our coprus of public Simulink models](Curated-Corpus-of-Publicly-Available-Simulink-Models)
@@ -27,7 +32,8 @@ See requirements at the end of this page.
 - Check out [Simulink model generator and differential testing](How-to-run).
 
 # Recent News
- - SLforge now supports utilizing many-core parallelization out-of-the-shelf (anonymous contribution)! 
+ - SLEMI: EMI-based mutation of Simulink models to find compiler bugs in Simulink. Our paper has been accepted for ICSE 2020!
+ - SLforge++: now SLforge supports utilizing many-core parallelization out-of-the-shelf! 
  - Our paper _Automatically Finding Bugs in a Commercial Cyber-Physical System Development Tool Chain with SLforge_ has been accepted at [40th International Conference on Software Engineering (ICSE) 2018](https://www.icse2018.org/);  **[ICSE 2018 Artifacts](ICSE-2018-Artifacts)**
  - SLforge has received third prize in the prestigious ACM/Microsoft Student Research Competition at 40th International Conference on Software Engineering (ICSE) 2018.
  - Presented poster _Understanding and Improving Cyber-Physical System Models and Development Tools_ at the _Doctoral Symposium_ at 40th International Conference on Software Engineering (ICSE) 2018
